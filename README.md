@@ -1,11 +1,11 @@
 # Dataset Description
 
-This directory contains the data used for the evaluation of the PrivTrajGen repository.
-This repository is ment to be used in combination with the [PrivTrajGen](https://github.com/erik-buchholz/CostOfTrajectoryPrivacy)
-and might not work as expected without it.
+This directory contains the data used for the evaluation of the CostOfTrajectoryPrivacy repository.
+It is included in the [CostOfTrajectoryPrivacy](https://github.com/erik-buchholz/CostOfTrajectoryPrivacy) repository as the submodule `data/`,
+but can also be used on its own.
 The data is described below.
 
-[1] [PrivTrajGen Repository](https://github.com/erik-buchholz/CostOfTrajectoryPrivacy)
+[1] [CostOfTrajectoryPrivacy Repository](https://github.com/erik-buchholz/CostOfTrajectoryPrivacy)
 
 ## Table Of Contents
 
@@ -34,13 +34,14 @@ TBD
 
 The pre-processed datasets used for the evaluation are stored in the following directory:
 ```
-data/processed/
+processed/
 ```
 However, the GeoLife and Porto Dataset were too large to be included in this repository.
 Therefore, these datasets were split up into smaller parts.
-The script `data/processed/reconstruct_datasets.py` can be used to reassemble the datasets:
+The script `processed/reconstruct_datasets.py` can be used to reassemble the datasets:
+
 ```shell
-python data/processed/reconstruct_datasets.py
+python processed/reconstruct_datasets.py
 ```
 
 After this, all code should work as expected.
@@ -63,7 +64,7 @@ All three files are already contained in this repository.
 | `all_latlon.csv`   | 3,079                  | 66,962           | /                                                                                       |
 
 The conversion of the raw data into the npy format used in the evaluation is described in the notebook
-`notebooks/fs_nyc.ipynb` which is part of the PrivTrajGen repository [1].
+`notebooks/fs_nyc.ipynb` which is part of the CostOfTrajectoryPrivacy repository [1].
 
 
 ### GeoLife
@@ -112,7 +113,7 @@ Refer to this [Readme](https://github.com/erik-buchholz/SoK-TrajGen/tree/main/da
 **The preprocessed version of the dataset is included in `data/processed/`, such that the preprocessing is optional.**
 
 The raw Porto dataset is available at [Kaggle](https://www.kaggle.com/c/pkdd-15-predict-taxi-service-trajectory-i/data).
-The preprocessing of the dataset is detailed in `notebooks/porto_taxi.ipynb` of the PrivTrajGen repository [1].
+The preprocessing of the dataset is detailed in `notebooks/porto_taxi.ipynb` of the CostOfTrajectoryPrivacy repository [1].
 
 ## Contact
 

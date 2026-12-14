@@ -6,6 +6,8 @@
 # Large files
 geolife_normalised_interpolated.npy
 porto_normalised_interpolated.npy
+# Redundant copies written when the dataset already exists
+*_reconstructed.npy
 
 # Folders that SHOULD NOT be committed and pushed to your repository
 # If you put any files inside the folders below, it will NOT be committed
