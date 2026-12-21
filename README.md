@@ -38,9 +38,11 @@ processed/
 ```
 However, the GeoLife and Porto Dataset were too large to be included in this repository.
 Therefore, these datasets were split up into smaller parts.
-The script `processed/reconstruct_datasets.py` can be used to reassemble the datasets:
+The script `processed/reconstruct_datasets.py` can be used to reassemble the datasets.
+Its only dependency is NumPy, listed in `requirements.txt`:
 
 ```shell
+pip install -r requirements.txt
 python processed/reconstruct_datasets.py
 ```
 
